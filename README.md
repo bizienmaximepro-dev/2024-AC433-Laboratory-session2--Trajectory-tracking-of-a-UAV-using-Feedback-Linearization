@@ -11,7 +11,7 @@ This work was completed as part of **AC433 - Motion Planning and Control for Rob
 ## Architecture 
 - `UAVFeedbackLinearize.slx` — Simulink file including the controller.
 - `AC433_TP2.pdf` — Detailed report of the methodology and results.
-- `Accref.mat`, `Positionref.mat`, `Psiref.mat`, `Veloref.mat` - References for the trajectory tracking obtained during TP1.
+- `Accref.mat`, `Positionref.mat`, `Psiref.mat`, `Veloref.mat` - Trajectory references to track (can be generated from TP1).
 
 ## Requirements
 
