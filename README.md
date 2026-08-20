@@ -1,4 +1,4 @@
-# Trajectory generation using differential flatness
+# Trajectory tracking using feedback linearization
 
 This project follows the course on trajectory tracking. It provides hands-on experience with the concepts covered during the course **differential flatness applied to trajectory planning for robotic systems** through practical implementation.
 
